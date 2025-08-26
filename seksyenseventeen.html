@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Faqih Learning Academy Packages</title>
+    <style>
+        :root {
+            --primary-color: #4f46e5;
+            --secondary-color: #1e293b;
+            --accent-color: #f59e0b;
+            --light-color: #f8fafc;
+            --dark-color: #0f172a;
+            --card-color: #020070; /* Added variable for card color */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-image: url('sicomel.jpg'), linear-gradient(rgba(2, 0, 112, 0.5), rgba(2, 0, 112, 0.5));
+            background-size: cover;
+            background-blend-mode: overlay;
+            color: var(--secondary-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            margin-bottom: 3rem;
+            border-radius: 0 0 20px 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .packages-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .package-card {
+            background-color: var(--card-color); /* Changed to navy blue */
+            color: white; /* Ensure text is readable on dark background */
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+            opacity: 0.9; /* Added opacity for transparency */
+        }
+
+        .package-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .package-header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .package-title {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .package-body {
+            padding: 1.5rem;
+        }
+
+        .package-features {
+            list-style-type: none;
+        }
+
+        .package-features li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+        }
+
+        .package-features li:last-child {
+            border-bottom: none;
+        }
+
+        .feature-icon {
+            margin-right: 0.7rem;
+            color: var(--accent-color);
+        }
+
+        .highlight {
+            background-color: #fef3c7;
+            padding: 0.1rem 0.5rem;
+            border-radius: 4px;
+            color: var(--dark-color);
+            font-weight: 600;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: var(--dark-color);
+            padding: 0.7rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #e69a0b;
+            transform: translateY(-2px);
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding: 2rem;
+            border-top: 1px solid #eee;
+        }
+
+        @media (max-width: 768px) {
+            .packages-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Section 17 Educational Programs</h1>
+            <p class="subtitle">Quality education tailored to your child's needs</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+
+                <!-- Embed Google Map -->
+                <div class="center" style="margin-top: 2rem;">
+                    <h2>Our Location</h2>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3984.1878056154337!2d101.5052395!3d3.0442913!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc52b76d6c519f%3A0x5ad1dd98c5619077!2s54%2C%20Jalan%20Selar%2017%2F26%2C%20Seksyen%2017%2C%2040200%20Shah%20Alam%2C%20Selangor!5e0!3m2!1sen!2smy!4v1754720419991!5m2!1sen!2smy" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <br> <br> <br>
+
+        <div class="packages-container">
+            <div class="package-card">
+                <div class="package-header">
+                    <h2 class="package-title">Transit Program</h2>
+                </div>
+                <div class="package-body">
+                    <ul class="package-features">
+                        <li><span class="feature-icon">✓</span> Safe transportation service for students</li>
+                        <li><span class="feature-icon">✓</span> Timely pickup and drop-off</li>
+                        <li><span class="feature-icon">✓</span> Licensed drivers</li>
+                    </ul>
+                    <div class="center">
+                        <a href="https://wa.me/601125754594" class="btn">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Weekdays Tuition Classes -->
+            <div class="package-card">
+                <div class="package-header">
+                    <h2 class="package-title">Weekdays Tuition Classes</h2>
+                </div>
+                <div class="package-body">
+                    <ul class="package-features">
+                        <li><span class="feature-icon">✓</span> Monday, Tuesday, Wednesday sessions</li>
+                        <li><span class="feature-icon">✓</span> Thursday/Friday replacement option</li>
+                        <li><span class="feature-icon">✓</span> Core subjects coverage</li>
+                        <li><span class="feature-icon">✓</span> Focused learning environment</li>
+                        <li><span class="feature-icon">✓</span> Small group sizes</li>
+                        <li><span class="feature-icon">✓</span> Experienced tutors</li>
+                    </ul>
+                    <div class="center">
+                        <a href="alfaqihlearning.html" class="btn">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reading Class -->
+            <div class="package-card">
+                <div class="package-header">
+                    <h2 class="package-title">Reading Class</h2>
+                </div>
+                <div class="package-body">
+                    <ul class="package-features">
+                        <li><span class="feature-icon">✓</span> Comprehensive reading program</li>
+                        <li><span class="feature-icon">✓</span> Phonics and comprehension</li>
+                        <li><span class="feature-icon">✓</span> Suitable for various levels</li>
+                        <li><span class="feature-icon">✓</span> Engaging materials</li>
+                        <li><span class="feature-icon">✓</span> Weekly progress reports</li>
+                    </ul>
+                    <div class="center">
+                        <a href="membaca.html" class="btn">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Math Class -->
+            <div class="package-card">
+                <div class="package-header">
+                    <h2 class="package-title">Math Class</h2>
+                </div>
+                <div class="package-body">
+                    <ul class="package-features">
+                        <li><span class="feature-icon">✓</span> Foundation to advanced math</li>
+                        <li><span class="feature-icon">✓</span> Interactive problem solving</li>
+                        <li><span class="feature-icon">✓</span> Real-world applications</li>
+                        <li><span class="feature-icon">✓</span> Individualized learning paths</li>
+                        <li><span class="feature-icon">✓</span> Weekly assessments</li>
+                    </ul>
+                    <div class="center">
+                        <a href="math.html" class="btn">Join Class</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quranic Recitation Class -->
+            <div class="package-card">
+                <div class="package-header">
+                    <h2 class="package-title">Quranic Recitation Class</h2>
+                </div>
+                <div class="package-body">
+                    <ul class="package-features">
+                        <li><span class="feature-icon">✓</span> Tajweed rules</li>
+                        <li><span class="feature-icon">✓</span> Proper pronunciation</li>
+                        <li><span class="feature-icon">✓</span> Memorization techniques</li>
+                        <li><span class="feature-icon">✓</span> Scheduled revisions</li>
+                        <li><span class="feature-icon">✓</span> Certified teachers</li>
+                    </ul>
+                    <div class="center">
+                        <a href="mengaji.html" class="btn">Register</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Weekend Class -->
+            <div class="package-card">
+                <div class="package-header">
+                    <h2 class="package-title">Weekend Classes</h2>
+                </div>
+                <div class="package-body">
+                    <ul class="package-features">
+                        <li><span class="feature-icon">✓</span> Saturday & Sunday sessions</li>
+                        <li><span class="feature-icon">✓</span> Intensive weekend learning</li>
+                        <li><span class="feature-icon">✓</span> Focused on consolidation</li>
+                        <li><span class="feature-icon">✓</span> Exam preparation</li>
+                        <li><span class="feature-icon">✓</span> Special workshops</li>
+                    </ul>
+                    <div class="center">
+                        <a href="alfaqihlearning.html" class="btn">Sign Up</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- English Class -->
+            <div class="package-card">
+                <div class="package-header">
+                    <h2 class="package-title">English Class</h2>
+                </div>
+                <div class="package-body">
+                    <ul class="package-features">
+                        <li><span class="feature-icon">✓</span> Grammar fundamentals</li>
+                        <li><span class="feature-icon">✓</span> Writing skills development</li>
+                        <li><span class="feature-icon">✓</span> Conversational practice</li>
+                        <li><span class="feature-icon">✓</span> Vocabulary building</li>
+                        <li><span class="feature-icon">✓</span> Interactive activities</li>
+                        <li><span class="feature-icon">✓</span> Native-speaking instructors</li>
+                    </ul>
+                    <div class="center">
+                        <a href="alfaqihlearning.html" class="btn">Start Learning</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <h3>Ready to enroll?</h3>
+            <p>Contact us for more information about our programs and schedules</p>
+            <p style="margin-top: 2rem;">© 2025 Al Faqih Learning Academy. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Al Faqih Learning Academy Packages</title>
+    <style>
+        :root {
+            --primary-color: #4f46e5;
+            --secondary-color: #1e293b;
+            --accent-color: #f59e0b;
+            --light-color: #f8fafc;
+            --dark-color: #0f172a;
+            --card-color: #020070; /* Added variable for card color */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-image: url('budakjawi.jpg'), linear-gradient(rgba(2, 0, 112, 0.5), rgba(2, 0, 112, 0.5));
+            background-size: cover;
+            background-blend-mode: overlay;
+            color: var(--secondary-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            margin-bottom: 3rem;
+            border-radius: 0 0 20px 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .packages-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .package-card {
+            background-color: var(--card-color); /* Changed to navy blue */
+            color: white; /* Ensure text is readable on dark background */
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+            opacity: 0.9; /* Added opacity for transparency */
+        }
+
+        .package-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .package-header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .package-title {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .package-body {
+            padding: 1.5rem;
+        }
+
+        .package-features {
+            list-style-type: none;
+        }
+
+        .package-features li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+        }
+
+        .package-features li:last-child {
+            border-bottom: none;
+        }
+
+        .feature-icon {
+            margin-right: 0.7rem;
+            color: var(--accent-color);
+        }
+
+        .highlight {
+            background-color: #fef3c7;
+            padding: 0.1rem 0.5rem;
+            border-radius: 4px;
+            color: var(--dark-color);
+            font-weight: 600;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: var(--dark-color);
+            padding: 0.7rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #e69a0b;
+            transform: translateY(-2px);
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding: 2rem;
+            border-top: 1px solid #eee;
+        }
+
+        @media (max-width: 768px) {
+            .packages-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+  </head>
+  <body>
+    <header>
+        <div class="container">
+            <h1>Section 8 Educational Programs</h1>
+            <p class="subtitle">Quality education tailored to your child's needs</p>
+        </div>
+    </header>
+
+    <main class="container">
+      <div class="center" style="margin-top: 2rem;">
+          <h2>Our Location</h2>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3984.0179324470496!2d101.51619009999999!3d3.0898843000000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc52722c9605b7%3A0x87191e5b718856e6!2s16-A%2C%20Jalan%20Muara%208%2F9%2C%20Seksyen%208%2C%2043000%20Shah%20Alam%2C%20Selangor!5e0!3m2!1sen!2smy!4v1754722699026!5m2!1sen!2smy" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+        <div class="packages-container">
+          <center>  <div class="package-card">
+                <div class="package-header">
+                    <h2 class="package-title">Seksyen 8</h2>
+                </div>
+                <div class="package-body">
+                    <ul class="package-features">
+                        <li><span class="feature-icon">✓</span> Bahasa Melayu</li>
+                        <li><span class="feature-icon">✓</span> Bahasa Arab</li>
+                        <li><span class="feature-icon">✓</span> Jawi</li>
+                        <li><span class="feature-icon">✓</span> Matematik</li>
+                    </ul>
+                    <div class="center">
+                        <a href="https://wa.me/601125754594" class="btn">Contact Us</a>
+                    </div>
+                </div>
+            </div> </center>
+    </div>
+        </main>
+        <footer>
+            <div class="container">
+                <h3>Ready to enroll?</h3>
+                <p>Contact us for more information about our programs and schedules</p>
+                <p style="margin-top: 2rem;">© 2025 Al Faqih Learning Academy. All rights reserved.</p>
+            </div>
+        </footer>
+  </body>
+</html>

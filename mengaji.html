@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mengaji Class Schedule - Al Faqih Learning Academy</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    :root {
+      --primary: #3498db;
+      --secondary: #2980b9;
+      --dark: #2c3e50;
+      --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: var(--font-main);
+      line-height: 1.6;
+      color: black; /* Changed text color to black */
+      background-image: url('background.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-color: #2c3e50;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    .section h2 {
+      color: black;
+      font-size: 2.5rem;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(255, 255, 255, 0.7);
+      z-index: 1;
+    }
+
+    header {
+      background-color: var(--dark);
+      color: white;
+      padding: 1rem 0;
+      text-align: center;
+      z-index: 2;
+      position: relative;
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .header-text {
+      flex-grow: 1;
+      text-align: center;
+    }
+
+    .logo {
+      width: 150px;
+      height: 150px;
+      object-fit: contain;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .hamburger {
+      cursor: pointer;
+      font-size: 1.5rem;
+      color: white;
+    }
+
+    .nav-menu {
+      display: none;
+      background-color: var(--primary);
+      position: absolute;
+      right: 0;
+      top: 100%;
+      width: 200px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+      z-index: 3;
+    }
+
+    .nav-menu ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .nav-menu ul li {
+      padding: 10px;
+      text-align: center;
+    }
+
+    .nav-menu ul li a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .nav-menu.active {
+      display: block;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+      flex-grow: 1;
+    }
+
+    .section {
+      padding: 2rem 0;
+      text-align: center;
+    }
+
+    .schedule-text {
+      color: black;
+    }
+
+    .back-button {
+      margin: 20px 0;
+      padding: 10px 20px;
+      background-color: var(--primary);
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 1rem;
+    }
+
+    .back-button:hover {
+      background-color: var(--secondary);
+    }
+
+    footer {
+      background-color: var(--dark);
+      color: white;
+      padding: 1rem 0;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .social-links {
+      margin-top: 1rem;
+    }
+
+    .social-links a {
+      margin: 0 1rem;
+      color: white;
+      text-decoration: none;
+      font-size: 1.5rem;
+    }
+
+    table {
+      margin: 20px auto;
+      border-collapse: collapse;
+      width: 80%;
+      color: black;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: center;
+    }
+
+    th {
+      background-color: var(--primary);
+      color: white;
+    }
+
+    .pdf-section {
+      margin: 20px 0;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .pdf-link {
+      display: inline-block;
+      margin: 10px 0;
+      padding: 10px 20px;
+      background-color: var(--primary);
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 1rem;
+    }
+
+    .pdf-link:hover {
+      background-color: var(--secondary);
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+  <header>
+    <div class="container header-content">
+      <img src="logofaqih.png" alt="Academy Logo" class="logo" />
+      <div class="header-text">
+        <h1>Al Faqih Learning Academy</h1>
+        <p>Your child's path to knowledge and excellence</p>
+      </div>
+      <div class="hamburger" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+    <nav class="nav-menu" id="navMenu">
+      <ul>
+        <li><a href="mengaji.html">Mengaji</a></li>
+        <li><a href="membaca.html" class="membaca-schedule">Membaca</a></li>
+        <li><a href="english.html">English</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h2>Mengaji Class Schedule</h2>
+      <p class="schedule-text"><strong>Class Schedule:</strong> Monday to Friday: 7:00 PM - 7:30 PM</p>
+<br>
+        <a href="alfaqihlearning.html" class="back-button">Back to Main Page</a>
+    </div>
+
+  </section>
+
+
+<br><br><br><br><br><br><br>
+  <footer>
+    <div class="container">
+      <h2>Contact Us</h2>
+      <div class="social-links" id="contact">
+        <a href="https://wa.me/601125754594" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.facebook.com/AkademiTuisyenLittleAlFaqih/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <p>&copy; 2025 Al Faqih Learning Academy. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const navMenu = document.getElementById("navMenu");
+      navMenu.classList.toggle("active");
+    }
+  </script>
+</body>
+</html>
